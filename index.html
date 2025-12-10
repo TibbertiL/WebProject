@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Сегодня над Землёй</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Hero -->
+    <header class="hero">
+      <h1>Сегодня над Землёй</h1>
+      <p class="subtitle">Момент, когда человечество вышло за пределы планеты — и не вернулось обратно</p>
+    </header>
+
+    <!-- Navigation buttons -->
+    <div class="navigation">
+      <a href="history.html" class="nav-btn">История присутствия в космосе</a>
+      <a href="satellites.html" class="nav-btn">Как спутники наблюдают за Землёй</a>
+    </div>
+
+    <!-- Intro text -->
+    <section class="intro">
+      <p>
+        С 1961 года кто-то из людей постоянно находится в космосе. 
+        Это не просто миссии — это непрерывная нить присутствия человечества за пределами атмосферы. 
+        Сегодня над нами летают исследователи, инженеры, мечтатели.
+      </p>
+      <p>
+        Этот сайт показывает: кто сейчас на орбите — и как выглядит наша планета глазами спутника.
+      </p>
+    </section>
+
+    <!-- Slider -->
+    <section class="slider-section">
+      <h2>Взгляд из космоса</h2>
+      <div class="slider" id="imageSlider">
+        <div class="slides">
+            <img src="images/MKS.jpg" alt="МКС">
+            <img src="images/night.jpg" alt="Ночная Земля">
+            <img src="images/planet.jpg" alt="Планета">
+            <img src="images/beer.jpg" alt="Солнце и Земля">
+        </div>
+        <button class="slider-btn prev" id="prevBtn">‹</button>
+        <button class="slider-btn next" id="nextBtn">›</button>
+        <div class="dots" id="sliderDots"></div>
+      </div>
+    </section>
+
+    <!-- Dynamic data -->
+    <main>
+      <section id="astronauts" class="section hidden">
+        <h2>Кто сейчас в космосе?</h2>
+        <ul id="crew-list"></ul>
+      </section>
+
+      <section id="earth" class="section hidden">
+        <h2>Свежий взгляд на Землю</h2>
+        <p>Последнее изображение, полученное со спутника DSCOVR:</p>
+        <img id="earth-image" alt="Сегодняшний вид Земли" />
+        <p class="caption" id="earth-date"></p>
+      </section>
+
+      <section id="loading" class="section">
+        <p>Загружаем данные из космоса…</p>
+      </section>
+
+      <section id="error" class="section hidden">
+        <p>Не удалось связаться с орбитой. Попробуйте позже.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Данные: <a href="http://open-notify.org/" target="_blank">Open Notify</a> • 
+         Изображения: <a href="https://epic.gsfc.nasa.gov/" target="_blank">NASA EPIC</a></p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

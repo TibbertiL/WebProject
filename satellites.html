@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Спутники, наблюдающие за Землёй</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <h1>Глаза, смотрящие на Землю</h1>
+      <p class="subtitle">Как спутники помогают нам понять планету</p>
+    </header>
+
+    <a href="index.html" class="back-link">← Назад на главную</a>
+
+    <section class="content-section">
+      <h2>Спутник DSCOVR и камера EPIC</h2>
+      <p>
+        Спутник <strong>DSCOVR</strong> (Deep Space Climate Observatory) находится в точке Лагранжа L1 — в 1,5 млн км от Земли, 
+        между Землёй и Солнцем. Там он постоянно видит освещённую сторону планеты.
+      </p>
+      <p>
+        Его камера <strong>EPIC</strong> (Earth Polychromatic Imaging Camera) делает снимки Земли каждые 1–2 часа в 10 разных спектральных каналах. 
+        Эти данные используются для изучения:
+      </p>
+      <ul>
+        <li>Озонового слоя</li>
+        <li>Аэрозолей и облаков</li>
+        <li>Уровня растительности (NDVI)</li>
+        <li>Положения суточной терминаторной линии</li>
+      </ul>
+
+      <h2>Почему это уникально?</h2>
+      <p>
+        В отличие от спутников на низкой орбите (например, Landsat), DSCOVR видит <strong>всю Землю целиком</strong> — как «голубой шар». 
+        Это позволяет отслеживать глобальные явления: пыльные бури, ураганы, вулканический пепел.
+      </p>
+
+      <h2>Другие важные наблюдатели</h2>
+      <ul>
+        <li><strong>Landsat (NASA/USGS)</strong> — детальные снимки поверхности с 1972 года.</li>
+        <li><strong>Sentinel (ESA)</strong> — европейская система мониторинга (Copernicus).</li>
+        <li><strong>GOES (NOAA)</strong> — наблюдение за погодой в реальном времени.</li>
+      </ul>
+
+      <h2>Доступ к данным</h2>
+      <p>
+        Все изображения EPIC доступны публично на <a href="https://epic.gsfc.nasa.gov/" target="_blank">epic.gsfc.nasa.gov</a>. 
+        API позволяет получать последние снимки, метаданные (расстояние до Земли, угол и т.д.) — именно это и используется на главной странице этого сайта.
+      </p>
+      <p>
+        Например, сегодня спутник находится на расстоянии около <strong>1,5 млн км</strong> от Земли, а расстояние до Солнца — почти <strong>148 млн км</strong>.
+      </p>
+      <h2>Мини-игра: Защитник орбиты</h2>
+      <p>Кликайте по спутникам и ракетам, чтобы "сбить" их! Не дайте им уйти в космос.</p>
+      <div class="game-container">
+        <canvas id="spaceGame" width="600" height="400"></canvas>
+        <div id="gameScore">Очки: 0</div>
+        <button id="startGameBtn">Начать игру</button>
+      </div>
+    </section>
+
+    <footer>
+      <p>Источники: <a href="https://epic.gsfc.nasa.gov/" target="_blank">NASA EPIC</a>, NOAA, ESA</p>
+    </footer>
+  </div>
+
+  <style>
+    .back-link {
+      display: inline-block;
+      margin-bottom: 1.5rem;
+      color: #4facfe;
+      text-decoration: none;
+    }
+    .back-link:hover {
+      text-decoration: underline;
+    }
+    .content-section {
+      background: rgba(20, 25, 40, 0.7);
+      padding: 1.8rem;
+      border-radius: 12px;
+      margin-bottom: 2rem;
+      line-height: 1.7;
+    }
+    .content-section h2 { 
+      margin: 1.5rem 0 1rem;
+      color: #4facfe;
+    }
+    .content-section ul {
+      padding-left: 1.5rem;
+      margin: 1rem 0;
+    }
+    .content-section li {
+      margin-bottom: 0.6rem;
+    }
+    .content-section a {
+      color: #4facfe;
+    }
+    /* Space shooter mini-game */
+.game-container {
+  margin-top: 2rem;
+  text-align: center;
+  position: relative;
+}
+
+#spaceGame {
+  background: #000;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 100, 255, 0.3);
+  display: block;
+  margin: 0 auto;
+}
+
+#gameScore {
+  margin: 0.8rem 0;
+  font-size: 1.2rem;
+  color: #4facfe;
+  font-weight: bold;
+}
+
+#startGameBtn {
+  padding: 0.6rem 1.4rem;
+  background: #2c3e50;
+  color: #4facfe;
+  border: 1px solid #4facfe;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+#startGameBtn:hover {
+  background: #34495e;
+}
+
+  </style>
+  <script src="script.js"></script>
+</body>
+
+</html>
